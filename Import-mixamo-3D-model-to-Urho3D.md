@@ -70,3 +70,4 @@ UrhoTournament use a script to batch all files to convert (see tool directory).
 Place generated files in Urho3D Data directory and adjust textures path in Material.xml if necessary.
 Animated model with material, textures and differents animations is now ready to use in Urho3D engine.
 
+![Screenshot](https://github.com/fredakilla/UrhoTournament/blob/master/UrhoTournament.jpg)
